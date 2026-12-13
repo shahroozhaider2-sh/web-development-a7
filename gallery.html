@@ -1,0 +1,205 @@
+
+<!-- Created by Shahrooz Haider -->
+<!-- Modified by Shahrooz Haider -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shahrooz Haider | Photo Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .gallery-hero {
+      padding: 65px 0 40px;
+      text-align: center;
+    }
+
+    .gallery-hero h1 {
+      font-size: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .gallery-hero p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: var(--text-light);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      padding: 25px 0 80px;
+    }
+
+    .gallery-card {
+      overflow: hidden;
+      background: var(--card-color);
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      transition: transform 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(41, 37, 31, 0.10);
+    }
+
+    .gallery-card img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+    }
+
+    .gallery-info {
+      padding: 18px;
+    }
+
+    .gallery-info span {
+      color: var(--main-color);
+      font-size: 0.7rem;
+      font-weight: bold;
+      letter-spacing: 1.5px;
+    }
+
+    .gallery-info h2 {
+      margin: 8px 0;
+      font-family: Georgia, serif;
+      font-size: 1.3rem;
+    }
+
+    .gallery-info p {
+      margin: 0;
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 760px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .gallery-card img {
+        height: 180px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-card img {
+        height: 240px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html"
+       aria-label="Shahrooz Haider home">
+      <span></span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="gallery.html" aria-current="page">Gallery</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="gallery-hero">
+      <p class="kicker">MY PHOTO COLLECTION</p>
+
+      <h1>Moments &amp; <span>Memories.</span></h1>
+         <h1>Responsive Gallery </h1>
+
+      <p>
+        Welcome to my photo gallery. Here are some moments,
+        places, and experiences that I would like to share.
+      </p>
+    </section>
+
+    <section class="gallery-grid" aria-label="Photo gallery">
+
+      <article class="gallery-card">
+        <img src="images/1.jpg"
+             alt="A beautiful outdoor scene">
+        <div class="gallery-info">
+          <span>01 / NATURE</span>
+          <h2>Beautiful Nature</h2>
+          <p>Enjoying the beauty of the world around me.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="images/2.jpg"
+             alt="A memorable place">
+        <div class="gallery-info">
+          <span>02 / PLACES</span>
+          <h2>Special Places</h2>
+          <p>Discovering new places and their beauty.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="images/3.jpg"
+             alt="A memorable day">
+        <div class="gallery-info">
+          <span>03 / MEMORIES</span>
+          <h2>Good Memories</h2>
+          <p>Keeping special moments alive through photos.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="images/4.jpg"
+             alt="A peaceful view">
+        <div class="gallery-info">
+          <span>04 / VIEWS</span>
+          <h2>Peaceful Views</h2>
+          <p>Finding beauty in simple things.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="images/5.jpg"
+             alt="An interesting experience">
+        <div class="gallery-info">
+          <span>05 / EXPERIENCES</span>
+          <h2>New Experiences</h2>
+          <p>Learning and exploring something new.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <img src="images/Shahrooz.jpeg"
+             alt="Shahrooz Haider">
+        <div class="gallery-info">
+          <span>06 / PERSONAL</span>
+          <h2>My Portrait</h2>
+          <p>A personal photo from my collection.</p>
+        </div>
+      </article>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>SHAHROOZ HAIDER</strong>
+    <p>Personal Website · A6</p>
+  </footer>
+
+</body>
+</html>

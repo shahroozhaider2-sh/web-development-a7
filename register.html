@@ -1,0 +1,80 @@
+<!-- Created by Shahrooz Haider -->
+<!-- Modified by Shahrooz Haider -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Shahrooz Haider</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="logo" href="index.html" aria-label="Shahrooz Haider home"><span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="register.html" aria-current="page">Register</a>
+      <a href="registered.html">Registered users</a>
+    </nav>
+  </header>
+
+  <main class="register-page">
+    <section class="register-intro">
+      <p class="kicker">JOIN THE COMMUNITY</p>
+      <h1>Create your <span>account.</span></h1>
+      <p>Register to connect with other people who enjoy technology, learning, and exploring new ideas. Complete the form below to get started.</p>
+    </section>
+
+    <form class="registration-form" id="entry-form">
+      <input type="hidden" name="source" value="a7-registration">
+      <div class="form-field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+      </div>
+
+      <div class="form-field">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+      </div>
+
+      <div class="form-field">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" minlength="3" autocomplete="username" required>
+      </div>
+
+      <div class="form-field">
+        <label for="password">Password</label>
+        <input id="password" type="password" minlength="8" autocomplete="new-password" required>
+      </div>
+
+      <div class="form-field">
+        <label for="user-type">User type</label>
+        <select id="user-type" name="user_type" required>
+          <option value="" selected disabled>Choose your user type</option>
+          <option value="learner">Fellow learner</option>
+          <option value="technology-enthusiast">Technology enthusiast</option>
+          <option value="collaborator">Collaborator or mentor</option>
+        </select>
+      </div>
+
+      <div class="terms-field">
+        <p class="terms-copy">By registering, you agree to use this personal learning community respectfully, share only appropriate content, and keep your sign-in details private.</p>
+        <label for="terms">
+          <input id="terms" name="terms" type="checkbox" value="accepted" required>
+          <span>I accept the Terms of Use.</span>
+        </label>
+      </div>
+
+      <button class="register-button" type="submit">Save details</button>
+      <p id="form-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer>
+    <strong>SHAHROOZ HAIDER</strong>
+    <p>Personal Website · A7</p>
+  </footer>
+</body>
+</html>
