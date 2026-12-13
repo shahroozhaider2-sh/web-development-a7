@@ -1,0 +1,53 @@
+<!-- Created by Ahtasham Hussain -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered users - Ahtasham Hussain</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="register.html">Register</a>
+            <a href="registed.html" aria-current="page">Registered users</a>
+        </nav>
+        <div class="header-content">
+            <p class="eyebrow">A7 LOCAL STORAGE</p>
+            <h1>Registered users</h1>
+            <p class="intro">View the registration details saved in this browser.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="card saved-data-card">
+            <h2>Saved registrations</h2>
+            <p id="table-status" role="status" aria-live="polite"></p>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-field="name">Name</th>
+                            <th scope="col" data-field="email">Email address</th>
+                            <th scope="col" data-field="username">Username</th>
+                            <th scope="col" data-field="password">Password</th>
+                            <th scope="col" data-field="user_type">User type</th>
+                            <th scope="col" data-field="accept_terms">Acceptance of terms of use</th>
+                            <th scope="col" data-field="source">Source</th>
+                            <th scope="col" data-field="submittedAt">Registration timestamp</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-rows"></tbody>
+                </table>
+            </div>
+            <button class="register-button clear-button" id="clear-table" type="button">Clear saved data</button>
+        </section>
+    </main>
+
+
+</body>
+</html>
